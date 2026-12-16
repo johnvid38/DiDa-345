@@ -86,8 +86,10 @@ p {
 }
 
 .chart-card {
-  margin: 28px 0;
-  padding: 18px; 
+  width: 100%;
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 10px; 
   border: 1px solid var(--line);
   border-radius: 12px;
   background: #fbfdfb;
@@ -101,7 +103,7 @@ p {
 .chart-frame iframe {
   display: block;
   width: 100%;
-  min-height: 480px;
+  height: 230px;
   border: 0;
 }
 
@@ -159,15 +161,15 @@ footer {
 <p>Among the transfers, the average recorded fee increased from approximately $20.4 million in 2010 to approximately $41.65 million in 2025. Additionally the median transfer fee also rose from $5.97 million to $14.41 over the same 15 year period.</p>
 
 <div class="chart-card">
-<h3>Average Transfer Fee</h3>
-<div class="chart-frame">
-<iframe
-title="Average Transfer Fee"
-src="https://datawrapper.dwcdn.net/YwTRT/2/"
-loading="lazy"
-scrolling=:"no">
-</iframe>
-</div>
+  <h3>Average Transfer Fee</h3>
+  <div class="chart-frame">
+    <iframe
+      title="Average Transfer Fee"
+      src="https://datawrapper.dwcdn.net/YwTRT/2/"
+      loading="lazy"
+      scrolling="no">
+    </iframe>
+  </div>
 </section>
 
 <p>Analyzing both of these figures is important as an average can be influenced by outliers. A handful of record breaking transfers can skew the overall average all the while most players are being paid for at modest rates. The median provides the perspective of identifying the middle most transaction in the data set, making it less influenced by outliers. The fact that both the mean and median increased suggests that the rise in money spent is not due to talent but rather a market shift.</p>
